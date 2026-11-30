@@ -25,7 +25,7 @@
 | 10 | [Мышь и свободная камера](10-week) | yaw / pitch, fov, scroll | 444 |
 | 11 | [Текстуры](11-week) | UV, wrap, фильтрация, mipmap, анизотропия | 642 |
 | 12 | [Несколько текстур](12-week) | texture units, `mix`, альфа-декаль, blend map | 545 |
-| 13 | [Нормали и диффузный свет](13-week) | ambient + diffuse, `normalMatrix`, Гуро vs Фонг |  |
+| 13 | [Нормали и диффузный свет](13-week) | ambient + diffuse, `normalMatrix`, Гуро vs Фонг | 727 |
 | — | [СРС](srs) | самостоятельная работа | 357 |
 
 <sub>Код — строки `.cpp` в папке недели.</sub>
