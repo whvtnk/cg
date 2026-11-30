@@ -5,9 +5,9 @@
 ![GLFW](https://img.shields.io/badge/GLFW-3.4-333333)
 ![GLM](https://img.shields.io/badge/GLM-1.0.1-333333)
 ![CMake](https://img.shields.io/badge/CMake-3.16+-064F8C?logo=cmake&logoColor=white)
-![Progress](https://img.shields.io/badge/недель%20сдано-12-2ea44f)
+![Progress](https://img.shields.io/badge/недель%20сдано-13-2ea44f)
 
-От пустого окна до текстурированной 3D-сцены со свободной камерой — один и тот же рендерер,
+От пустого окна до освещённой текстурированной 3D-сцены со свободной камерой — один и тот же рендерер,
 который каждую неделю получает новый этап графического конвейера.
 
 ## Недели
@@ -25,6 +25,7 @@
 | 10 | [Мышь и свободная камера](10-week) | yaw / pitch, fov, scroll | 444 |
 | 11 | [Текстуры](11-week) | UV, wrap, фильтрация, mipmap, анизотропия | 642 |
 | 12 | [Несколько текстур](12-week) | texture units, `mix`, альфа-декаль, blend map | 545 |
+| 13 | [Нормали и диффузный свет](13-week) | ambient + diffuse, `normalMatrix`, Гуро vs Фонг |  |
 | — | [СРС](srs) | самостоятельная работа | 357 |
 
 <sub>Код — строки `.cpp` в папке недели.</sub>
