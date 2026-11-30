@@ -35,7 +35,9 @@ cmake -S . -B build && cmake --build build && ./build/cg
 
 `lightPos = (1.5 sin t, 1.0, 1.5 cos t)`, `glUniform3fv` — render циклінің ішінде. Ақ кубик — жарық көзі (Қ1).
 
-![орбита](screenshots/02-light-moving.png)
+
+https://github.com/user-attachments/assets/546a145a-b14f-4d33-95d5-fa0712f520f8
+
 
 **Камераны қозғалтқанда жарық өзгере ме?** Жоқ. `diffuse = max(dot(N, L), 0)` тек нормальға, `FragPos`-қа және `lightPos`-қа тәуелді — үшеуі де әлемдік координатта, камераның орны формулада жоқ.
 Камераға тәуелді болуы керек құраушы — **specular (айналық жылтыр)**: оған көзге қарай бағыт `viewPos − FragPos` керек, бізде әлі жоқ.
@@ -46,7 +48,9 @@ cmake -S . -B build && cmake --build build && ./build/cg
 
 | `max`-сыз | `max`-пен |
 |:-:|:-:|
-| ![](screenshots/03-no-max.png) | ![](screenshots/03b-with-max.png) |
+
+https://github.com/user-attachments/assets/b31d623e-9cba-4ee2-9feb-f91c1334e702
+
 
 **Есептеу:** `ambient + diffuse = 0.4 + (−1) = −0.6`.
 Түс теріс бола алмайды — фреймбуферге жазғанда `[0, 1]` аралығына қиылады, `−0.6 → 0`. Жақ қап-қара, `ambient`-тің 0.4 үлесі де «жеп қойылды».
@@ -58,7 +62,9 @@ cmake -S . -B build && cmake --build build && ./build/cg
 
 | А: `mat3(model)` — қате | Б: `transpose(inverse(model))` — дұрыс |
 |:-:|:-:|
-| ![](screenshots/04-wrong-normal.png) | ![](screenshots/05-right-normal.png) |
+
+https://github.com/user-attachments/assets/e72b5cf4-d558-4bf7-8847-df5bf0c3e29c
+
 
 **Қолмен есептеу.** Оң жақтың нормалі `n = (1, 0, 0)`. `R(45°)`: `n → (0.707, 0.707, 0)`.
 
@@ -76,7 +82,9 @@ cmake -S . -B build && cmake --build build && ./build/cg
 
 | 0.0 | 0.1 | 0.5 |
 |:-:|:-:|:-:|
-| ![](screenshots/06-ambient-0.png) | ![](screenshots/06b-ambient-01.png) | ![](screenshots/07-ambient-05.png) |
+
+https://github.com/user-attachments/assets/5e2a183c-76d2-48ea-b8d6-e023b802376a
+
 
 - **0.0** — жарыққа қарамаған жақтар қап-қара, фонмен қосылып кетеді, пішін жоғалады. Шын өмірде мұндай болмайды: көлеңкеге де қабырғадан, еденнен, аспаннан шағылған жарық түседі.
 - **0.5** — керісінше, бәрі жуылып кетеді: жарық жақ пен көлеңке арасындағы айырма аз, көлем сезімі жоғалады.
