@@ -232,11 +232,40 @@ https://github.com/user-attachments/assets/1ce7771f-a4e5-4ffa-84c4-b82fe3f22f02
 
 </details>
 
+<details>
+<summary><b>13</b> — Нормали и диффузный свет (5 заданий + дополнительные)</summary>
+
+**Базовая часть** — ambient + diffuse по Ламберту
+
+<img src="13-week/screenshots/01-basic.png" width="400">
+
+**1.** Источник света движется по орбите
+
+<img src="13-week/screenshots/02-light-moving.png" width="400">
+
+**2.** Без `max(..., 0.0)` / с `max` (ambient = 0.4, свет за кубом)
+
+<img src="13-week/screenshots/03-no-max.png" width="400"> <img src="13-week/screenshots/03b-with-max.png" width="400">
+
+**3.** `mat3(model)` / `transpose(inverse(model))` на вытянутом кубе
+
+<img src="13-week/screenshots/04-wrong-normal.png" width="400"> <img src="13-week/screenshots/05-right-normal.png" width="400">
+
+**4.** ambient 0.0 / 0.5
+
+<img src="13-week/screenshots/06-ambient-0.png" width="400"> <img src="13-week/screenshots/07-ambient-05.png" width="400">
+
+**5.** Гуро / Фонг
+
+<img src="13-week/screenshots/08-gouraud.png" width="400"> <img src="13-week/screenshots/09-phong.png" width="400">
+
+</details>
+
 ## Сборка
 
 Каждая неделя — отдельный CMake-проект:
 
 ```bash
-cd 12-week
+cd 13-week
 cmake -S . -B build && cmake --build build && ./build/cg
 ```
