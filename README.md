@@ -235,29 +235,37 @@ https://github.com/user-attachments/assets/1ce7771f-a4e5-4ffa-84c4-b82fe3f22f02
 <details>
 <summary><b>13</b> — Нормали и диффузный свет (5 заданий + дополнительные)</summary>
 
-**Базовая часть** — ambient + diffuse по Ламберту
+**1.** Свет по орбите
 
-<img src="13-week/screenshots/01-basic.png" width="400">
 
-**1.** Источник света движется по орбите
+https://github.com/user-attachments/assets/546a145a-b14f-4d33-95d5-fa0712f520f8
 
-<img src="13-week/screenshots/02-light-moving.png" width="400">
 
-**2.** Без `max(..., 0.0)` / с `max` (ambient = 0.4, свет за кубом)
+**2.** Без `max` / с `max`
 
-<img src="13-week/screenshots/03-no-max.png" width="400"> <img src="13-week/screenshots/03b-with-max.png" width="400">
 
-**3.** `mat3(model)` / `transpose(inverse(model))` на вытянутом кубе
+https://github.com/user-attachments/assets/b31d623e-9cba-4ee2-9feb-f91c1334e702
 
-<img src="13-week/screenshots/04-wrong-normal.png" width="400"> <img src="13-week/screenshots/05-right-normal.png" width="400">
 
-**4.** ambient 0.0 / 0.5
+**3.** `mat3(model)` / `transpose(inverse(model))`
 
-<img src="13-week/screenshots/06-ambient-0.png" width="400"> <img src="13-week/screenshots/07-ambient-05.png" width="400">
+
+https://github.com/user-attachments/assets/e72b5cf4-d558-4bf7-8847-df5bf0c3e29c
+
+
+**4.** ambient 0.0 … 0.5
+
+
+https://github.com/user-attachments/assets/5e2a183c-76d2-48ea-b8d6-e023b802376a
+
 
 **5.** Гуро / Фонг
 
 <img src="13-week/screenshots/08-gouraud.png" width="400"> <img src="13-week/screenshots/09-phong.png" width="400">
+
+**Дополнительные:** солнце, цветной свет, два источника
+
+<img src="13-week/screenshots/10-directional.png" width="266"> <img src="13-week/screenshots/11-color-light.png" width="266"> <img src="13-week/screenshots/12-two-lights.png" width="266">
 
 </details>
 
