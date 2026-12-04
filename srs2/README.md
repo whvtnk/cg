@@ -5,7 +5,7 @@
 ## Құрастыру және іске қосу
 
 ```bash
-cd 14-week-srs
+cd srs2
 cmake -S . -B build && cmake --build build
 ./build/cg            # стенд
 ./build/cg --report   # README-дегі есептерді бағдарламамен шығару
