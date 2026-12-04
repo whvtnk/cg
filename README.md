@@ -28,6 +28,7 @@
 | 13 | [Нормали и диффузный свет](13-week) | ambient + diffuse, `normalMatrix`, Гуро vs Фонг | 727 |
 | 14 | [Блинн-Фонг](14-week) | specular, halfway, specular map, ослабление | 845 |
 | — | [СРС](srs) | самостоятельная работа | 357 |
+| — | [СРС 14: стенд материалов](14-week-srs) | 5 материалов, ряд ослабления, прожектор | 509 |
 
 <sub>Код — строки `.cpp` в папке недели.</sub>
 
@@ -302,6 +303,17 @@ https://github.com/user-attachments/assets/5e2a183c-76d2-48ea-b8d6-e023b802376a
 <img src="14-week/screenshots/12-materials.png" width="800">
 
 <img src="14-week/screenshots/14-two-lights.png" width="400"> <img src="14-week/screenshots/15-spotlight.png" width="400">
+
+</details>
+
+<details>
+<summary><b>СРС 14</b> — Стенд материалов</summary>
+
+https://github.com/whvtnk/cg/raw/main/14-week-srs/demo.mp4
+
+<img src="14-week-srs/screenshots/01-stand.png" width="400"> <img src="14-week-srs/screenshots/05-no-attenuation.png" width="400">
+
+<img src="14-week-srs/screenshots/06-spotlight.png" width="400"> <img src="14-week-srs/screenshots/07-closeup-E.png" width="400">
 
 </details>
 
