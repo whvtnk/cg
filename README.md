@@ -5,7 +5,7 @@
 ![GLFW](https://img.shields.io/badge/GLFW-3.4-333333)
 ![GLM](https://img.shields.io/badge/GLM-1.0.1-333333)
 ![CMake](https://img.shields.io/badge/CMake-3.16+-064F8C?logo=cmake&logoColor=white)
-![Progress](https://img.shields.io/badge/недель%20сдано-13-2ea44f)
+![Progress](https://img.shields.io/badge/недель%20сдано-14-2ea44f)
 
 От пустого окна до освещённой текстурированной 3D-сцены со свободной камерой — один и тот же рендерер,
 который каждую неделю получает новый этап графического конвейера.
@@ -26,6 +26,7 @@
 | 11 | [Текстуры](11-week) | UV, wrap, фильтрация, mipmap, анизотропия | 642 |
 | 12 | [Несколько текстур](12-week) | texture units, `mix`, альфа-декаль, blend map | 545 |
 | 13 | [Нормали и диффузный свет](13-week) | ambient + diffuse, `normalMatrix`, Гуро vs Фонг | 727 |
+| 14 | [Блинн-Фонг](14-week) | specular, halfway, specular map, ослабление | 845 |
 | — | [СРС](srs) | самостоятельная работа | 357 |
 
 <sub>Код — строки `.cpp` в папке недели.</sub>
@@ -269,11 +270,46 @@ https://github.com/user-attachments/assets/5e2a183c-76d2-48ea-b8d6-e023b802376a
 
 </details>
 
+<details>
+<summary><b>14</b> — Блинн-Фонг (5 заданий + дополнительные)</summary>
+
+**Базовая часть:** блеск только на металлической рамке (specular map)
+
+<img src="14-week/screenshots/01-basic.png" width="400">
+
+**1.** Фонг / Блинн-Фонг — у Фонга пятно обрезано
+
+<img src="14-week/screenshots/02-phong.png" width="400"> <img src="14-week/screenshots/03-blinn.png" width="400">
+
+**2.** shininess 2 / 32 / 256
+
+<img src="14-week/screenshots/04-shin-2.png" width="266"> <img src="14-week/screenshots/05-shin-32.png" width="266"> <img src="14-week/screenshots/06-shin-256.png" width="266">
+
+**3.** Движущийся источник
+
+<img src="14-week/screenshots/07-light-moving.png" width="800">
+
+**4.** Ослабление: дистанция 7 / 20 / 100
+
+<img src="14-week/screenshots/08-att-7.png" width="266"> <img src="14-week/screenshots/08b-att-20.png" width="266"> <img src="14-week/screenshots/09-att-100.png" width="266">
+
+**5.** Без карты / инвертированная карта
+
+<img src="14-week/screenshots/10-no-specmap.png" width="400"> <img src="14-week/screenshots/11-inverted-specmap.png" width="400">
+
+**Дополнительные:** материалы, цветной свет, два источника, прожектор
+
+<img src="14-week/screenshots/12-materials.png" width="800">
+
+<img src="14-week/screenshots/14-two-lights.png" width="400"> <img src="14-week/screenshots/15-spotlight.png" width="400">
+
+</details>
+
 ## Сборка
 
 Каждая неделя — отдельный CMake-проект:
 
 ```bash
-cd 13-week
+cd 14-week
 cmake -S . -B build && cmake --build build && ./build/cg
 ```
